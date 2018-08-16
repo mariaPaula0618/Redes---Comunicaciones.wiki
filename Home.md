@@ -7,9 +7,11 @@ Una red de comunicaciones está constituida por elementos tanto como de hardware
 ¿Cómo se clasifican las redes?
 La clasificación de la red se puede dar el medio de unión (Inalámbrica o alámbrica), o conforme a la distancia geográfica entre los nodos, es decir, dependiendo de la expansión de las redes.
 ¿Qué tipos de redes existen?
-•	REDES AREA LOCAL (LAN)
-•	REDES DE AREA AMPLIA (WAN)
-•	REDES METROPOLITANAS (MAN)
+
+*  REDES AREA LOCAL (LAN)
+     * 
+REDES DE AREA AMPLIA (WAN)
+REDES METROPOLITANAS (MAN)
 
 ![](https://gloriapin.files.wordpress.com/2010/10/red2.jpg)
  
