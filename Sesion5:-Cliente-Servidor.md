@@ -40,7 +40,54 @@ Existe un agente entre cliente y servidor el cual esta dividido en 3 capas
 
 ![](http://www.geocities.ws/cei_world/images/3tier.gif)
 
-El agente actua como un Monitor de transacciones y se encarga de no permitir la saturación del servidor ademas de proveer respuesta a la solicitudes. Tiene como ventajas en no afectar al cliente con cambios como el idioma del servidor o con el Back-end pero se debe tener en constante 
+El agente actua como un Monitor de transacciones y se encarga de no permitir la saturación del servidor ademas de proveer respuesta a la solicitudes. Tiene como ventajas en no afectar al cliente con cambios como el idioma del servidor o con el Back-end pero se debe tener en constante administración el trafico de datos y tolerancia a fallas.
+
+### N-niveles
+
+Básicamente los servicios son prestados por diferentes servidores, lo cual hace que al cliente hacer el llamado empieza la interacción entre diferentes servidores hasta el cliente nuevamente. Cuenta con muchos servidores pero el cliente solo se comunica con un servidor.
+
+## VENTAJAS Y DESVENTAJAS CLIENTE/SERVIDOR
+
+### Ventajas
+
+* Sistema abierto--> Manejar datos a través de la red.
+* Heterogeneidad--> 
+* Interoperabilidad--> habilidad de dos o más sistemas o componentes para intercambiar información y utilizar la información intercambiada (cliente/servidor).
+* Escalabilidad--> La transformación de elementos no afecta otros.
+* Adaptabilidad--> Compatible con nuevas tecnologías.
+
+### Desventajas
+* No es correcto para algunas aplicaciones.
+* En algunas ocasiones es mas costoso que otros sistemas.
+
+## MECANISMOS INVOLUCRADOS CLIENTE/SERVIDOR
+
+* Dirección IP: para conocer origen y destino de los mensajes.
+* El proceso especifico al cual va dirigido el mensaje (Se necesita conocer el numero puerto).
+* Confiabilidad de la comunicación (Selección de protocolo de transporte).
+* Establecer canal de comunicación basándose en los protocolos de transporte.
+* Comunicación bi o multidireccional. (concurrencia).
+
+### PUERTO
+
+Es un numero entre 0 y 65.536, el cual permite identificar un proceso en un computador.
+
+* Asignación de puertos universal --> Numero específicos a procesos frecuentemente utilizados, estos puertos se conocen como "puertos buen conocidos" (wel known ports).
+    Ejemplo:
+
+
+
+
+* Asignación de puertos dinámica --> el emisor solicita al receptor el puerto por el cual se puede comunicar, donde hay una autoridad central que asigna dicho numero de puerto al proceso requerido.
+
+
+
+### SOCKET
+
+Es un conector de red
+
+
+
 
 
 
