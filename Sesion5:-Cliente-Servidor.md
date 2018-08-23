@@ -122,4 +122,8 @@ Clases tipo Socket:
 Crear un Socket es estar en el punto inicial de la comunicación. --> Métodos para establecer flujos de datos C/S.
 
 * InputStream getInputStream()throws IOException --> flujo de datos (TCP)
-* OutputStream getOutputStream
+* OutputStream getOutputStream() throws IOException --> flujo de datos (TCP)
+* void close() --> cierra el Socket y libera los recursos de la red.
+* InetAddress getInetAddress() --> obetener ip del equipo al cual esta conectado el Socket
+* int getPort() --> Numero del puerto al cual esta conectado el socket
+* InetAddress getLocalAddress()--> direccion local a la cual esta unida el socket
