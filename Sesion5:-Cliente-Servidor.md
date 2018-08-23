@@ -84,10 +84,42 @@ Es un numero entre 0 y 65.536, el cual permite identificar un proceso en un comp
 
 ### SOCKET
 
-Es un conector de red
+Es un conector de red. Dos programas (posiblemente situados en computadoras distintas) pueden intercambiar cualquier flujo de datos, generalmente de manera fiable y ordenada.
+
+las aplicaciones defininen el socket identificando:
+
+* Que un programa sea capaz de localizar al otro. Dirección IP.
+* Numero de Puerto en uso, que identifican a un programa dentro de cada computadora
+* Tipo de protocolo usado por la aplicación (TCP ó UDP).
+
+Nota: Un socket es un proceso o hilo existente en la máquina cliente por tanto el proceso servidor debe ser un proceso miltihilo, para poder responderle a múltiples clientes.
+
+**Socket en el lado del servidor**
+Espera en linea hasta que el cliente realice alguna petición. (Socket enlazado a un puerto especifico).
+
+**Socket en el lado del cliente**
+Se conoce el host y numero de puerto del servidor. para establecer una conexión, El cliente se reúne con el servidor mediante el nombre del computador donde se esta ejecutando y el numero de puerto.
 
 
 
+# Implementanción en JAVA
 
+Socket --> Conexión de red TCP
 
+Clases tipo Socket:
 
+* Socket --> para clientes
+* ServerSocket --> para servidores
+
+**Constructores -->**
+* Socket (String equipo, int numeroPuerto) throws IOException
+* Socket (InetAddress direccion, int numeroPuerto) throws IOException
+* Socket (String equipo, int numeroPuerto, InetAddress direccionLocal, int puerto local) throws IOException
+* Socket (InetAddress direccion, int puerto, InetAddress direccionLocal, int puerto local) throws IOException
+
+**Metodos de instancia -->**
+
+Crear un Socket es estar en el punto inicial de la comunicación. --> Métodos para establecer flujos de datos C/S.
+
+* InputStream getInputStream()throws IOException --> flujo de datos (TCP)
+* OutputStream getOutputStream
