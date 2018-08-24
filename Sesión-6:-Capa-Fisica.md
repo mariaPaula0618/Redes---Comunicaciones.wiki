@@ -18,10 +18,16 @@ como modelar dicha señal y analizarla matematicamente:
 
 ## MEDIOS DE TRANSMISIÓN GUIADOS
 
-* Medios Magnéticos --> Una de las formas más comunes para transportar datos de una computadora a otra es almacenarlos en cinta magnética o medios removibles (por ejemplo, DVD regrabables)
+ La transmisión de datos se realiza por medio de ondas electromagnéticas. Los medios de transmisión guiados conducen (guían) las ondas a través de un camino físico, ejemplos de estos medios son el cable coaxial, la fibra óptica y el par trenzado.
 
-* Par Trenzado
+* **Medios Magnéticos -->** Una de las formas más comunes para transportar datos de una computadora a otra es almacenarlos en cinta magnética o medios removibles (por ejemplo, DVD regrabables)
 
-* Cable coaxial
+*** Par Trenzado--> **Consiste en un conjunto de pares de hilos de cobre, conductores cruzados entre sí. Con la apariencia de una molécula de ADN.
+su ancho de banda depende del calibre del alambre y de la distancia que recorre.
 
-* Lineas Eléctricas
+Tienen bajo costo.
+
+* **Cable coaxial-->**  Consta de un alambre de cobre duro en su parte central.
+Tiene gran ancho de banda y una excelente inmunidad al ruido.
+
+
