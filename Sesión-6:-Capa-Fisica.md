@@ -24,7 +24,7 @@ como modelar dicha señal y analizarla matematicamente:
 
 * **Medios Magnéticos -->** Una de las formas más comunes para transportar datos de una computadora a otra es almacenarlos en cinta magnética o medios removibles (por ejemplo, DVD regrabables)
  
-**Par Trenzado-->** Consiste en un conjunto de pares de hilos de cobre, conductores cruzados entre sí. Con la apariencia de una molécula de ADN.
+*  **Par Trenzado-->** Consiste en un conjunto de pares de hilos de cobre, conductores cruzados entre sí. Con la apariencia de una molécula de ADN.
 su ancho de banda depende del calibre del alambre y de la distancia que recorre.
 
 Tienen bajo costo.
