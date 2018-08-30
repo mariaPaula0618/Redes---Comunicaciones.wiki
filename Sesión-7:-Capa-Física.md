@@ -60,6 +60,27 @@ la comunicación inalámbrica nació de la necesidad de estar todo el tiempo en 
 
 ## Espectro electromagnético
 
-Es  distribución energética del conjunto de las ondas electromagnéticas.(Propagación en el espacio)
+Es  distribución energética del conjunto de las ondas electromagnéticas.(Propagación en el espacio).
+estas ondas tienen una frecuencia la cual se define como el número de oscilaciones por segundo de una onda y se mide en Hz. y su  longitua es el período espacial de la misma, es decir, la distancia que hay de pulso a pulso (se denota con λ (lambda)). En el vacío, todas las ondas electromagnéticas viajan a la misma velocidad sin importar cuál sea su frecuencia. Esta velocidad se conoce como velocidad de la luz, c
 
+Relación entre las variables del espectro:
+ f, λ y c (en el vacío) es--> λf = c
+Dado que c es una constante, si conocemos el valor f podemos encontrar λ y viceversa.
 
+## Radio transmisión
+Las ondas de radio frecuencia (RF) son fáciles de generar, pueden recorrer distancias largas y penetrar edificios con facilidad, de modo que son muy utilizados en la comunicación, tanto en interiores como en exteriores. Las ondas de radio también son omnidireccionales, lo cual significa que viajan en todas direcciones desde la fuente, por lo que el transmisor y el receptor no tienen que estar alineados físicamente.
+
+**Pérdida de trayectoria:** Es la atenuación que le ocurre a las ondas de radio cuando estas se alejan de la fuente.
+
+A bajas frecuencias, las ondas de radio cruzan bien los obstáculos, pero produce perdida de trayectoria. A frecuencias altas las ondas de radio tienden a viajar en línea recta y rebotan en los obstáculos.
+
+## Transmisión por microondas
+Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un haz estrecho. Al concentrar toda la energía en un pequeño haz por medio de una antena parabólica se obtiene una relación señal-ruido mucho más alta, pero las antenas transmisora y receptora deben estar alineadas entre sí con precisión.
+
+Se utilizan para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión
+
+## Transmisión Infrarroja
+Las ondas infrarrojas no guiadas se usan mucho para la comunicación de corto alcance. El control remoto de los televisores, grabadoras de vídeo y estéreos utilizan comunicación infrarroja, pero esta tienen un gran problema y es que: no atraviesan objetos sólidos.
+
+## Transmisión por ondas de luz
+Una aplicación más moderna es conectar las redes LAN de dos edificios mediante láser montados en sus azoteas. La señalización óptica mediante láser es de naturaleza unidireccional, por lo que cada extremo necesita su propio láser y su propio fotodetector.
